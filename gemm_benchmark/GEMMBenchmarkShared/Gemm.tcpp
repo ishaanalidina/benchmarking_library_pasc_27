@@ -1,0 +1,2 @@
+template class Gemm<double>;
+template class Gemm<float>;

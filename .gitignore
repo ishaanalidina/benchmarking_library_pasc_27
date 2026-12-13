@@ -1,0 +1,16 @@
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.a
+.vscode/
+_deps/
+.idea/
+.cmake/
+Makefile
+gemmBench
+A_Matrix
+B_Matrix
+x_Matrix
+err_file
+benchmark_run_test
+build/

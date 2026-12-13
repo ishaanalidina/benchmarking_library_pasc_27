@@ -1,0 +1,11 @@
+title = "Serial CPU Case - AOCL with warmup"
+
+[system]
+arch = "AOCL_Warmup"
+
+[datatype]
+#prec = "FP64"
+prec = "d"
+
+[GEMM]
+dimensions = [32, 32, 32]

@@ -1,0 +1,11 @@
+title = "Serial CPU Case - OpenBLAS"
+
+[system]
+arch = "OpenBLAS"
+
+[datatype]
+#prec = "FP64"
+prec = "d"
+
+[GEMM]
+dimensions = [2, 2, 2]

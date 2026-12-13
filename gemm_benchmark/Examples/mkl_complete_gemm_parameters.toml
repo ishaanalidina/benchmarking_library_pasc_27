@@ -1,0 +1,11 @@
+title = "Serial CPU Case - MKL - Complete"
+
+[system]
+arch = "MKL_Complete"
+
+[datatype]
+#prec = "FP64"
+prec = "d"
+
+[GEMM]
+dimensions = [2, 2, 2]

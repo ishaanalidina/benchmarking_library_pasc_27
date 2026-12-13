@@ -1,0 +1,9 @@
+/// Idea for .tcpp file from https://cplusplus.com/forum/general/221822/.
+
+//template class CPUGemm<std::float128_t>;
+//template class CPUGemm<std::float64_t>;
+//template class CPUGemm<std::float32_t>;
+//template class CPUGemm<std::float16_t>;
+
+template class AOCLGemm<double>;
+template class AOCLGemm<float>;

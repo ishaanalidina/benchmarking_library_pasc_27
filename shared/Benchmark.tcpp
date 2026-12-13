@@ -1,0 +1,2 @@
+template class Benchmark<double>;
+template class Benchmark<float>;

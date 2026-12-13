@@ -1,0 +1,12 @@
+title = "Single GPU Case - CuBLAS Complete with Warmup"
+
+[system]
+arch = "CUBLAS_Complete_Warmup"
+
+[datatype]
+#prec = "FP64"
+prec = "s"
+
+[GEMM]
+dimensions = [32, 32, 32]
+#dimensions = [2, 2, 2]

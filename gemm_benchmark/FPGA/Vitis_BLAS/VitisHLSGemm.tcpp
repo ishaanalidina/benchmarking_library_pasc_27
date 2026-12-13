@@ -1,0 +1,8 @@
+
+//template class VitisHLSGemm<std::float128_t>;
+//template class VitisHLSGemm<std::float64_t>;
+//template class VitisHLSGemm<std::float32_t>;
+//template class VitisHLSGemm<std::float16_t>;
+
+template class VitisHLSGemm<double>;
+template class VitisHLSGemm<float>;

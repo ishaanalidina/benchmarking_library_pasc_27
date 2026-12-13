@@ -1,0 +1,1 @@
+This is a repository containing the (WIP) benchmarking library for the PhD "Towards more sustainable HPC for CFD applications" by Ishaan Alidina.

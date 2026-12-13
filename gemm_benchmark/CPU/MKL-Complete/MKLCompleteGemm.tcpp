@@ -1,0 +1,4 @@
+/// Idea for .tcpp file from https://cplusplus.com/forum/general/221822/.
+
+template class MKLCompleteGemm<double>;
+template class MKLCompleteGemm<float>;

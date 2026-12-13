@@ -1,0 +1,20 @@
+title = "Single GPU Case - HIPBLAS Complete"
+
+[system]
+arch = "HIP_Complete"
+
+[datatype]
+#prec = "FP64"
+prec = "d"
+
+[GEMM]
+#dimensions = [32, 32, 32]
+dimensions = [2, 2, 2]
+
+[GEMM.GPU]
+batchedRun = false
+uniformStriding = false
+# If using a batched and uniformly strided run.
+batchCount = 1
+strideLengths = [1, 1, 1]
+# TODO: If using a batched and non-uniformly strided run.
